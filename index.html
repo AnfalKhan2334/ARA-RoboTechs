@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARA RoboTechs</title>
+  <link rel="shortcut icon" href="./imgs/15.jpg" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#0b0f1a;color:#fff;scroll-behavior:smooth;}
+
+    header{position:fixed;top:0;width:100%;background:rgba(0,0,0,0.85);padding:15px 20px;z-index:1000;transition:0.3s;}
+    header.scrolled{box-shadow:0 0 15px #00eaff;}
+    nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+    nav h1{color:#00eaff;font-size:22px;margin-bottom:5px;}
+    nav ul{list-style:none;display:flex;gap:15px;flex-wrap:wrap;}
+    nav a{text-decoration:none;color:#fff;transition:0.3s;font-size:14px;}
+    nav a:hover, nav a.active{color:#00eaff;}
+
+    section{padding:120px 20px 60px;min-height:100vh;}
+    h3.section-title{text-align:center;font-size:28px;margin-bottom:30px;color:#00eaff;}
+
+    .home{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:80px;}
+    .home h2{font-size:36px;margin-bottom:10px;animation:fadeIn 1.5s;color:#00eaff;}
+    .home p{max-width:500px;opacity:0.9;margin:10px 0;font-size:15px;}
+    .home .cta-btn{margin-top:25px;padding:12px 25px;background:#00eaff;color:#000;border-radius:8px;font-weight:600;text-decoration:none;font-size:14px;display:inline-block;}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:40px;}
+    .card{background:#11162a;padding:15px;border-radius:12px;opacity:0;transform:translateY(30px);transition:0.5s ease;cursor:pointer;}
+    .card.show{opacity:1;transform:translateY(0);}
+    .card:hover{transform:translateY(-6px);box-shadow:0 8px 20px rgba(0,234,255,0.25);}
+    .card img{width:100%;border-radius:10px;}
+    .card p{margin-top:8px;font-size:13px;opacity:0.9;text-align:center;}
+
+    .about{max-width:700px;margin:auto;text-align:center;line-height:1.6;font-size:14px;}
+
+    .contact-form{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:12px;}
+    .contact-form input,.contact-form textarea{padding:10px;border-radius:6px;border:none;outline:none;font-size:14px;}
+    .contact-form button{padding:12px;border:none;border-radius:6px;background:#00eaff;color:#000;font-weight:600;cursor:pointer;font-size:14px;}
+    .contact-form button:hover{background:#00c0d4;}
+
+    footer{background:#050814;text-align:center;padding:20px;font-size:12px;}
+    #imgBox{position:fixed;inset:0;background:rgba(0,0,0,0.8);display:none;justify-content:center;align-items:center;z-index:2000;}
+    #imgBox img{max-width:90%;border-radius:12px;}
+
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)}}
+
+    @media(max-width:600px){
+      .home h2{font-size:28px;}
+      .home p{font-size:14px;max-width:90%;}
+      nav h1{font-size:18px;}
+      nav a{font-size:12px;}
+      section{padding:100px 15px 40px;}
+      h3.section-title{font-size:22px;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>ARA RoboTechs</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#robots">Robots</a></li>
+      <li><a href="#cars">Cars</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <h2>ARA RoboTechs</h2>
+  <p><strong>Innovating Intelligence. Driving the Future.</strong></p>
+  <p>Engineering the future of AI robotics and smart mobility through intelligent design, advanced automation, and sustainable innovation.</p>
+
+  <a href="#robots" class="cta-btn">Explore Our Technology</a>
+
+  <div class="gallery" style="margin-top:40px">
+    <div class="card"><p>🤖 Advanced AI Robotics</p></div>
+    <div class="card"><p>🚗 Smart & Autonomous Vehicles</p></div>
+    <div class="card"><p>🎨 Modern Futuristic Design</p></div>
+    <div class="card"><p>🌱 Sustainable & Reliable Technology</p></div>
+  </div>
+
+  <h3 class="section-title" style="margin-top:50px">Our Innovations</h3>
+  <div class="gallery">
+    <div class="card"><img src="./imgs/01.png"><p>AI-powered robots engineered for precision and efficiency.</p></div>
+    <div class="card"><img src="./imgs/04.png"><p>Smart robotics solutions for modern industries.</p></div>
+    <div class="card"><img src="./imgs/07.png"><p>Intelligent smart cars redefining future mobility.</p></div>
+  </div>
+
+  <p style="max-width:700px;margin:40px auto;opacity:0.9">At ARA RoboTechs, we integrate artificial intelligence, advanced robotics, and intelligent vehicle systems to build future-ready solutions for industries and smart mobility.</p>
+
+  <div class="gallery" style="margin-top:30px">
+    <div class="card"><p>🔬 AI & Robotics Research</p></div>
+    <div class="card"><p>🧠 Expert Engineering Team</p></div>
+    <div class="card"><p>🌍 Global Innovation Vision</p></div>
+  </div>
+
+  <div class="gallery" style="margin-top:40px">
+    <div class="card"><img src="./imgs/11.png"><p>Electric Sports car</p></div>
+    <div class="card"><img src="./imgs/12.png"><p>Team work with expert Engineers</p></div>
+    <div class="card"><img src="./imgs/13.png"><p>Global Innovation Vision</p></div>
+    <div class="card"><img src="./imgs/09.png"><p>Electric Sports car</p></div>
+    <div class="card"><img src="./imgs/14.png"><p>Human assist robot</p></div>
+  </div>
+
+  <div style="margin-top:50px">
+    <a href="#contact" class="cta-btn">Join Us in Shaping the Future</a>
+  </div>
+</section>
+
+<section id="robots">
+  <h3 class="section-title">Our AI Robots</h3>
+  <div class="gallery">
+    <div class="card"><img src="./imgs/01.png"><p>Advanced AI automation robot.</p></div>
+    <div class="card"><img src="./imgs/02.png"><p>Smart industrial robot.</p></div>
+    <div class="card"><img src="./imgs/03.png"><p>Human assist AI robot.</p></div>
+    <div class="card"><img src="./imgs/04.png"><p>Healthcare intelligent robot.</p></div>
+    <div class="card"><img src="./imgs/05.png"><p>Future-ready AI research robot.</p></div>
+  </div>
+</section>
+
+<section id="cars">
+  <h3 class="section-title">Our Smart Cars</h3>
+  <div class="gallery">
+    <div class="card"><img src="./imgs/06.png"><p>AI powered electric car.</p></div>
+    <div class="card"><img src="./imgs/07.png"><p>Autonomous smart vehicle.</p></div>
+    <div class="card"><img src="./imgs/08.png"><p>Luxury futuristic car.</p></div>
+    <div class="card"><img src="./imgs/09.png"><p>High performance smart car.</p></div>
+    <div class="card"><img src="./imgs/10.png"><p>Eco-friendly future mobility.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h3 class="section-title">About Us</h3>
+  <div class="about">
+    <p><strong>Who We Are</strong><br>ARA RoboTechs is a next-generation technology company founded by three visionary innovators with a shared passion for artificial intelligence, robotics, and smart mobility. We design and manufacture AI-powered robots and modern smart cars that redefine the future of technology.</p>
+    <p style="margin-top:20px"><strong>Our Mission</strong><br>To create intelligent, reliable, and sustainable AI solutions that enhance human life, improve industries, and shape the future of smart automation and mobility.</p>
+    <p style="margin-top:20px"><strong>Our Vision</strong><br>To become a global leader in AI robotics and smart vehicle manufacturing by delivering innovative, ethical, and future-ready technologies.</p>
+    <p style="margin-top:20px"><strong>Our Core Values</strong></p>
+    <ul style="list-style:none;margin-top:10px">
+      <li>🚀 Innovation & Research</li>
+      <li>🤖 Human-Centered AI</li>
+      <li>🌱 Sustainability & Responsibility</li>
+      <li>🔐 Safety & Reliability</li>
+      <li>🌍 Global Impact</li>
+    </ul>
+    <p style="margin-top:20px"><strong>What Makes Us Different</strong><br>What sets ARA RoboTechs apart is our focus on combining cutting-edge AI, modern design, and real-world usability. Our products are engineered with precision, aesthetics, and long-term sustainability in mind.</p>
+    <p style="margin-top:20px"><strong>Future Plans & Roadmap</strong><br>Our future roadmap includes the development of fully autonomous electric vehicles, advanced humanoid and industrial robots, expansion into healthcare and logistics solutions, and the creation of global R&D innovation hubs.</p>
+    <p style="margin-top:20px"><strong>Our Founders</strong><br>Founded by three technology-driven entrepreneurs — Anfal Khan, Rehan Khattak, and Asadullah — ARA RoboTechs brings together expertise in AI engineering, robotics design, and smart vehicle systems to deliver world-class innovation.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h3 class="section-title">Contact Us</h3>
+  <form class="contact-form" action="https://formspree.io/f/xkoooydo" method="POST" id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" maxlength="50"  required>
+    <input type="email" name="email" placeholder="Your Email" maxlength="50"  required>
+    <textarea name="message" rows="5" placeholder="Your Message" maxlength="500"  required></textarea>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="formMessage" style="text-align:center;margin-top:15px;color:#00eaff;font-weight:600;display:none">Your message has been sent successfully! 🚀</p>
+  <p style="text-align:center;margin-top:10px">Email: hr.ararobotechs.com | ceo.ararobotechs.com</p>
+</section>
+
+<footer> © 2026 ARA RoboTechs. All Rights Reserved.</footer>
+
+<div id="imgBox"></div>
+
+<script>
+// Header scroll effect
+const header=document.querySelector("header");
+window.addEventListener("scroll",()=>{header.classList.toggle("scrolled",scrollY>40);});
+
+// Nav link active on scroll
+const sections=document.querySelectorAll("section");
+const navLinks=document.querySelectorAll("nav a");
+window.addEventListener("scroll",()=>{
+  let current="";
+  sections.forEach(sec=>{if(scrollY>=sec.offsetTop-120){current=sec.id}});
+  navLinks.forEach(link=>{link.classList.toggle("active",link.getAttribute("href")==="#"+current);});
+});
+
+// Reveal cards on scroll
+const cards=document.querySelectorAll(".card");
+const reveal=()=>{cards.forEach(card=>{if(card.getBoundingClientRect().top<window.innerHeight-100){card.classList.add("show")}});};
+window.addEventListener("scroll",reveal);reveal();
+
+// Image modal
+const box=document.getElementById("imgBox");
+document.querySelectorAll(".card img").forEach(img=>{img.onclick=()=>{box.innerHTML=`<img src='${img.src}'>`;box.style.display="flex";}});
+box.onclick=()=>box.style.display="none";
+
+// Contact form success message with fade in/out
+const contactForm = document.getElementById('contactForm');
+const formMessage = document.getElementById('formMessage');
+contactForm.addEventListener('submit', function(){
+  formMessage.style.display = 'block';
+  formMessage.style.opacity = 0;
+  let opacity = 0;
+  let fadeIn = setInterval(()=>{
+    opacity += 0.05;
+    formMessage.style.opacity = opacity;
+    if(opacity >= 1) clearInterval(fadeIn);
+  },20);
+  setTimeout(()=>{
+    let fadeOut = setInterval(()=>{
+      opacity -= 0.05;
+      formMessage.style.opacity = opacity;
+      if(opacity <= 0) {
+        clearInterval(fadeOut);
+        formMessage.style.display = 'none';
+      }
+    },20);
+  },5000);
+});
+</script>
+
+</body>
+</html>
